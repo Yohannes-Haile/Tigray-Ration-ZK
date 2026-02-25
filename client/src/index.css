@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Bahnschrift", "Segoe UI Variable", "Segoe UI", "Candara", "Trebuchet MS", sans-serif;
+  color: #f6f2e9;
+  background-color: #101312;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 15% 20%, rgba(242, 166, 80, 0.25), transparent 45%),
+    radial-gradient(circle at 80% 10%, rgba(79, 191, 166, 0.2), transparent 45%),
+    linear-gradient(135deg, #0b0f0e 0%, #141b19 45%, #1d1b16 100%);
+}
+
+.bg-site {
+  background: transparent;
+}
+
+.tab-button {
+  @apply rounded-full border px-5 py-2 text-sm uppercase tracking-[0.2em] transition;
+}
+
+.tab-active {
+  @apply border-white/40 bg-white/10 text-white;
+}
+
+.tab-inactive {
+  @apply border-white/10 text-white/60 hover:border-white/30 hover:text-white;
+}
+
+.panel {
+  @apply rounded-3xl border border-white/10 bg-white/5 p-6;
+  /* Using standard CSS for the shadow to avoid Tailwind parser errors */
+  box-shadow: 0 20px 60px -40px rgba(0, 0, 0, 0.9);
+}
+
+.panel-title {
+  font-family: "Sitka Display", "Georgia", "Times New Roman", serif;
+  @apply text-2xl font-semibold text-white;
+}
+
+.panel-subtitle {
+  @apply mt-2 text-sm text-white/70;
+}
+
+.primary-button {
+  @apply rounded-2xl bg-[#f2a650] px-6 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#1b1106] transition hover:translate-y-[-1px];
+  /* Standard CSS shadow */
+  box-shadow: 0 12px 30px -20px rgba(242, 166, 80, 0.8);
+}
+
+.primary-button:hover {
+  box-shadow: 0 14px 34px -18px rgba(242, 166, 80, 0.9);
+}
+
+.claim-button {
+  @apply rounded-2xl border bg-white/5 px-5 py-4 text-left text-sm font-semibold uppercase tracking-[0.15em] transition hover:translate-y-[-1px] hover:bg-white/10;
+}
