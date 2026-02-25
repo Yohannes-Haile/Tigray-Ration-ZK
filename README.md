@@ -10,6 +10,18 @@ Privacy-preserving, offline-first ration distribution prototype using Semaphore 
 
 Core idea: each IDP has a local Semaphore identity. The server stores only the identity commitment (a hash), and stores claim nullifiers to prevent a second claim for the same item and month.
 
+## Context and Motivation: The Tigray Crisis
+This project was developed to address the humanitarian and infrastructure challenges following the conflict in Tigray (2020-2022).
+
+| Challenge | Tigray Ration-ZK solution |
+| --- | --- |
+| Infrastructure blackout | Local-first architecture: operates on local LANs and SQLite, ensuring aid continues during total internet shutdowns. |
+| Surveillance risks | Zero-knowledge privacy: replaces name-based hitlists with mathematical hashes. No personal data is stored on the server. |
+| Lost identification | Self-sovereign identity: IDPs hold their own private keys via QR codes, allowing claims even if physical IDs are lost. |
+| Resource scarcity | Cryptographic nullifiers: prevents corruption and double-dipping by ensuring each identity can only claim a specific ration once per period. |
+
+"In a post-conflict zone, a list of names is a liability. This ledger proves that code can be a tool for human dignity, ensuring fair distribution without compromising safety."
+
 ## Architecture
 - **Client** (Distribution/Admin UI)
   - Generates/loads a local identity.
