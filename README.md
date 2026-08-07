@@ -1,4 +1,4 @@
-# Tigray Ration-ZK
+# Ration-ZK
 
 Privacy-preserving, offline-first ration distribution prototype using Semaphore zero-knowledge proofs. The system prevents double-dipping without storing real names or IDs.
 
